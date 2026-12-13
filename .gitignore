@@ -3,3 +3,5 @@
 __pycache__/
 *.pyc
 *.difypkg
+.doc/
+解剖台/
